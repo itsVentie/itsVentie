@@ -1,9 +1,7 @@
 <table border="0" width="100%" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="middle" width="45%">
-      <a href="https://ventie.dev">
         <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjZjMW9qb2Y0aHV4NjFmb2Vqc2d1cmhvejJjaTByeDR2OWpvdGo3byZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/sNUWF7fAUP2q4/200.webp" alt="prana system error optimized  webp loop" width="100%" style="border-radius: 8px;" />
-      </a>
     </td>
     <td width="5%"></td>
     <td align="left" valign="middle" width="50%">
@@ -33,7 +31,7 @@
               <tr style="border: none;"><td align="center" style="border: none; padding: 4px 0 0 0;"><sub>Rust</sub></td></tr>
             </table>
           </a>
-          <a href="#" style="text-decoration:none; display: inline-block; text-align: center;">
+          <a href="#" style="text-decoration:none; display: inline-block; text-align: center; margin-right: 15px;">
             <table align="left" style="border-collapse: collapse; border: none;">
               <tr style="border: none;"><td align="center" style="border: none; padding: 0;"><img src="https://icon.icepanel.io/Technology/svg/Python.svg" width="36" height="36" alt="Python" /></td></tr>
               <tr style="border: none;"><td align="center" style="border: none; padding: 4px 0 0 0;"><sub>Python</sub></td></tr>
@@ -81,6 +79,29 @@
       </td>
     </tr>
     <tr>
+      <td align="left"><b>Frontend, UI & Desktop</b></td>
+      <td align="left">
+        <a href="#" style="text-decoration:none">
+          <table display="inline" align="left">
+            <tr><td align="center"><img src="https://cdn.simpleicons.org/svelte" width="36" height="36" alt="Svelte" /></td></tr>
+            <tr><td align="center"><sub>Svelte</sub></td></tr>
+          </table>
+        </a>
+        <a href="#" style="text-decoration:none">
+          <table display="inline" align="left">
+            <tr><td align="center"><img src="https://raw.githubusercontent.com/slint-ui/slint/master/logo/slint-logo-square-dark.svg" width="36" height="36" alt="Slint" /></td></tr>
+            <tr><td align="center"><sub>Slint</sub></td></tr>
+          </table>
+        </a>
+        <a href="#" style="text-decoration:none">
+          <table display="inline" align="left">
+            <tr><td align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMifviCwHVMRq7V1CxSaiw5guTgbKp4n6oYlTM7XEKRg&s=10" width="36" height="36" alt="egui" /></td></tr>
+            <tr><td align="center"><sub>egui</sub></td></tr>
+          </table>
+        </a>
+      </td>
+    </tr>
+    <tr>
       <td align="left"><b>Frameworks, Libraries & Runtime</b></td>
       <td align="left">
         <a href="#" style="text-decoration:none">
@@ -116,7 +137,7 @@
       </td>
     </tr>
     <tr>
-      <td align="left"><b>Data, Logs & Telemetry</b></td>
+     <td align="left"><b>Data, Logs & Telemetry</b></td>
       <td align="left">
         <a href="#" style="text-decoration:none">
           <table display="inline" align="left">
@@ -138,8 +159,20 @@
         </a>
         <a href="#" style="text-decoration:none">
           <table display="inline" align="left">
+            <tr><td align="center"><img src="https://cdn.simpleicons.org/sqlite/003B57" width="36" height="36" alt="SQLite" /></td></tr>
+            <tr><td align="center"><sub>SQLite</sub></td></tr>
+          </table>
+        </a>
+        <a href="#" style="text-decoration:none">
+          <table display="inline" align="left">
             <tr><td align="center"><img src="https://cdn-icons-png.flaticon.com/128/11389/11389860.png" width="36" height="36" alt="redb" /></td></tr>
             <tr><td align="center"><sub>redb</sub></td></tr>
+          </table>
+        </a>
+        <a href="#" style="text-decoration:none">
+          <table display="inline" align="left">
+            <tr><td align="center"><img src="https://cdn.simpleicons.org/opentelemetry/FFFFFF" width="36" height="36" alt="OpenTelemetry" /></td></tr>
+            <tr><td align="center"><sub>OTel</sub></td></tr>
           </table>
         </a>
       </td>
